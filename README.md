@@ -30,7 +30,7 @@ What you need to install the software:
     cd StemSplitter
     ```
 
-2. **Build and Run the Docker Container**
+2. **Build and Run the Docker Container!!!!!!**
 
     ```bash
     docker build -t audio-server .
